@@ -31,7 +31,7 @@
       --course-carousel-text-size: 16px;
       margin-top: 16px;
     }
-    .content-card { margin-top: 16px; padding: 15px 16px; border-left: 7px solid var(--color-accent); border-radius: 12px; background: var(--color-surface-muted); }
+    .content-card { margin-top: 16px; }
     .content-card h3 { margin: 0 0 6px; color: var(--color-primary); font-size: 19px; }
     .content-card p { margin: 0; font-size: 16px; line-height: 1.5; }
     .flip-card-grid, .technique-grid { display: grid; gap: 12px; margin-top: 16px; }
@@ -48,6 +48,8 @@
     .framework-check .category-sorter__item h3 { margin: 0; padding-right: 12px; font-weight: 400; }
     .framework-check .category-sorter__status { margin-bottom: 12px; }
     @media (min-width: 701px) and (max-width: 850px) {
+      .technique-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1.65fr); }
+      .technique-grid .card { padding: 8px 10px; }
       .flip-card-grid course-flip-card { --course-flip-card-image-height: 80px; }
     }
     @media (max-width: 700px) {
@@ -146,13 +148,13 @@
           <!-- User-authorized researched expansion; ASQ confirms Improve as the fourth phase. -->
           <article class="card"><h3>DMAIC</h3><p>A five-phase method for improving existing processes: Define the problem, Measure current performance, Analyze root causes, Improve the process, and Control performance to sustain results.</p></article>
         </div>
-        <article class="content-card"><h3>Closing thoughts</h3><p>All problem-solving frameworks share certain processes: identifying and understanding the problem, brainstorming solutions, choosing and implementing the solutions, and monitoring their effectiveness.</p></article>
+        <article class="card card-highlight content-card"><h3>Closing thoughts</h3><p>All problem-solving frameworks share certain processes: identifying and understanding the problem, brainstorming solutions, choosing and implementing the solutions, and monitoring their effectiveness.</p></article>
       </section>
 
 
       <section class="panel" data-source-slides="7" aria-labelledby="title-4">
         <h2 class="panel-title" id="title-4">Learning check</h2>
-        <p class="panel-sub">Classify each action by its problem-solving component. Drag an action to a category, or select an action and then select a category using a mouse, touch, or Enter/Space.</p>
+        <p class="check-instructions">Classify each action by its problem-solving component. Drag an action to a category, or select an action and then select a category using a mouse, touch, or Enter/Space.</p>
         <course-category-sorter class="framework-check" item-type="action" completion-message="Correct. You classified all three actions: Identify/Define clarifies the problem, Analyze examines its causes, and Solve selects and implements solutions." aria-label="Classify problem-solving actions">
           <p class="category-sorter__status" data-category-sorter-status role="status" aria-live="polite">Select an action, then choose its category.</p>
           <div class="category-sorter__items" data-category-sorter-items aria-label="Actions to classify">

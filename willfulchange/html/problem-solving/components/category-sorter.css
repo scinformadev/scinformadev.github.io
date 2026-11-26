@@ -134,8 +134,8 @@ course-category-sorter {
 
 .category-sorter__status.is-success { color: var(--color-primary); }
 .category-sorter__status.is-error {
-  border-color: var(--color-accent-warm);
-  background: var(--color-surface-info);
+  border-color: var(--color-feedback-incorrect);
+  background: var(--color-feedback-incorrect-surface);
   color: var(--color-text);
 }
 .category-sorter__status-icon {

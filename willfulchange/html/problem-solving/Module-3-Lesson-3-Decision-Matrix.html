@@ -34,6 +34,10 @@
     @media (min-width: 701px) {
       .matrix-match .course-matching-exercise__layout { grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr); }
     }
+    @media (min-width: 701px) and (max-width: 850px) {
+      .matrix-match .course-matching-exercise__strategy,
+      .matrix-match .course-matching-exercise__example { min-height: 32px; }
+    }
     @media (max-width: 700px) {
       .intro-layout, .how-layout, .use-grid { grid-template-columns: 1fr; }
       .matrix-image { max-height: 220px; }
@@ -86,8 +90,9 @@
       </section>
       <section class="panel" data-source-slides="29" aria-labelledby="title-3" hidden>
         <h2 class="panel-title" id="title-3">Learning check</h2>
-        <p class="check-scenario">A community organization must choose one of three dates for a public workshop. Match each decision matrix step to an action. Drag actions, or use the Up and Down arrow keys.</p>
-        <course-matching-exercise class="matrix-match" left-label="Decision matrix step" right-label="Workshop planning action — reorder to match" item-label="action" aria-label="Match decision matrix steps to workshop planning actions">
+        <p class="check-scenario">A community organization must choose one of three dates for a public workshop.</p>
+        <p class="check-instructions">Match each decision matrix step to an action. Drag actions, or use the Up and Down arrow keys.</p>
+        <course-matching-exercise class="matrix-match course-matching-exercise--compact-footer" left-label="Decision matrix step" right-label="Workshop planning action — reorder to match" item-label="action" aria-label="Match decision matrix steps to workshop planning actions">
           <script type="application/json">
 [
   {"strategy":"List options","example":"List the three possible workshop dates."},

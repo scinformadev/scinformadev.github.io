@@ -21,8 +21,6 @@
     .importance-card h3 { font-size: 18px; }
     .thinking-steps { --course-carousel-height: 330px; --course-carousel-mobile-height: 360px; --course-carousel-padding: 24px; margin-top: 16px; }
     .thinking-steps .course-carousel__item { align-items: stretch; text-align: left; }
-    .step-example { margin-top: 20px; padding: 14px 16px; border-left: 5px solid var(--color-accent); border-radius: 10px; background: var(--color-surface-muted); }
-    .step-example h4 { margin: 0 0 6px; font-size: 18px; }
     .steps-match .course-matching-exercise__strategy-list,
     .steps-match .course-matching-exercise__example-list { gap: 6px; }
     .steps-match .course-matching-exercise__strategy { min-height: 44px; padding: 4px 10px; }
@@ -33,7 +31,8 @@
       .steps-match .course-matching-exercise__layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
     }
     @media (min-width: 701px) and (max-width: 900px) {
-      .intro-layout { grid-template-columns: 140px minmax(0, 1fr); }
+      .intro-layout { grid-template-columns: 112px minmax(0, 1fr); gap: 14px; }
+      .intro-layout .course-term__body, .importance-card { padding: 10px 12px; }
     }
     @media (max-width: 700px) {
       .intro-layout { grid-template-columns: 1fr; }
@@ -60,7 +59,7 @@
         <div class="intro-layout">
           <div class="image-slot filled thinking-image"><img src="images/module2-lesson1-critical-thinking.png" alt="Four head silhouettes show a question mark, gears, a light bulb, and a checkmark along a rising path."></div>
           <div>
-            <course-term header="DEFINITION">
+            <course-term header="DEFINITION" term="Critical thinking">
               <p>An analytical approach to problem solving and decision-making. Leaders who learn critical thinking can rise above biases and assumptions that often hinder decision-making by recognizing assumptions, evaluating arguments, and drawing informed conclusions, which enhance their decision-making ability.</p>
             </course-term>
             <article class="card importance-card">
@@ -91,7 +90,7 @@
           <article data-carousel-item>
             <h3>Step 4: Ask questions</h3>
             <p>Curiosity drives critical thinking. Leaders should ask probing questions, challenge assumptions, and seek deeper insights.</p>
-            <div class="step-example"><h4>Example</h4><p>A team leader asks, “Why are our project timelines consistently delayed?” to uncover underlying issues.</p></div>
+            <div class="step-example"><h4>Example</h4><p>A team leader asks, “Walk me through how the project unfolded. Where did work start to fall behind schedule?” After listening, the leader follows up with, “What could we change at that point to keep the next project on track?”</p></div>
           </article>
           <article data-carousel-item>
             <h3>Step 5: Identify the best solution</h3>
@@ -102,7 +101,7 @@
       </section>
       <section class="panel" data-source-slides="17" aria-labelledby="title-2" hidden>
         <h2 class="panel-title" id="title-2">Learning check</h2>
-        <p class="panel-sub">Reorder the actions to match the steps. Drag them, or use the Up and Down arrow keys.</p>
+        <p class="check-instructions">Reorder the actions to match the steps. Drag them, or use the Up and Down arrow keys.</p>
         <course-matching-exercise class="steps-match" left-label="Steps" right-label="Actions — reorder to match" item-label="action" aria-label="Put the five critical thinking steps in order">
           <script type="application/json">
 [

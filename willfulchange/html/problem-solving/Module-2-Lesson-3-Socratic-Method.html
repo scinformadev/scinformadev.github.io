@@ -16,12 +16,9 @@
     .panel[hidden] { display: none; }
     .definition-layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: center; margin-top: 20px; }
     .socratic-video { --course-video-player-height: 260px; --course-video-player-mobile-height: 238px; }
-    .socratic-steps { --course-carousel-height: 320px; --course-carousel-mobile-height: 360px; --course-carousel-padding: 20px; margin-top: 12px; }
+    .socratic-steps { --step-example-margin: 16px; --course-carousel-height: 320px; --course-carousel-mobile-height: 360px; --course-carousel-padding: 20px; margin-top: 12px; }
     .socratic-steps .course-carousel__item { align-items: stretch; text-align: left; }
-    .step-example { margin-top: 16px; padding: 14px 16px; border-left: 5px solid var(--color-accent); border-radius: 10px; background: var(--color-surface-muted); }
-    .step-example h4 { margin: 0 0 6px; font-size: 18px; }
     .check-scenario { margin: 8px 0; font-size: 16px; line-height: 1.5; }
-    .check-instructions { margin: 0 0 8px; font-size: 16px; }
     .check-grid { display: grid; grid-template-columns: 1fr; gap: 6px; }
     .check-grid .course-true-false__card { gap: 4px 12px; padding: 6px 12px; }
     .check-grid .course-true-false__statement,
@@ -34,7 +31,7 @@
 <body>
   <!-- Source: Developing your problem solving and critical thinking skills-Shortened Version.pptx.
        Definition: slide 21. Eight application steps: slides 22–24. Examples: accompanying notes.
-       Step 1 has no separate example in the notes. True/false questions are based on these sources,
+       Step 1 separates the scenario goal from the instruction in the source slide. True/false questions are based on these sources,
        as requested. Presenter-only cues, other tools, and module recap are outside this lesson. -->
   <div class="app">
     <header class="lesson-header">
@@ -56,7 +53,7 @@
       <section class="panel" data-source-slides="22–24" aria-labelledby="title-1" hidden>
         <h2 class="panel-title" id="title-1">Socratic method in process</h2>
         <p class="panel-sub">Scenario: A staff member consistently arrives late to team meetings.</p>
-        <course-carousel class="socratic-steps" aria-label="Eight steps applying the Socratic method"><article data-carousel-item><h3>Step 1: Clarify the goal</h3><p>Determine the purpose of using the Socratic method: understand the reasons behind the staff member’s consistent lateness and find a solution that addresses the issue.</p></article>
+        <course-carousel class="socratic-steps" aria-label="Eight steps applying the Socratic method"><article data-carousel-item><h3>Step 1: Clarify the goal</h3><p>Determine the purpose of using the Socratic method.</p><div class="step-example"><h4>Example</h4><p>Understand the reasons behind the staff member&#8217;s consistent lateness and find a solution that addresses the issue.</p></div></article>
 <article data-carousel-item><h3>Step 2: Establish a constructive dialogue</h3><p>Approach the staff member in a non-confrontational manner, expressing concern and a desire to understand their perspective.</p><div class="step-example"><h4>Example</h4><p>“I’ve noticed that you’ve been arriving late to our team meetings consistently. Can we discuss what might be causing this?”</p></div></article>
 <article data-carousel-item><h3>Step 3: Ask open-ended questions</h3><p>Encourage the staff member to think critically about their behavior and its impact.</p><div class="step-example"><h4>Example</h4><p>“What factors do you think are contributing to your lateness? How do you think your lateness affects the team?”</p></div></article>
 <article data-carousel-item><h3>Step 4: Probe for reasons and evidence</h3><p>Dig deeper into the staff member’s responses to uncover underlying reasons for their behavior.</p><div class="step-example"><h4>Example</h4><p>“You mentioned traffic as a reason for your lateness. Have you considered leaving earlier or using alternate routes?”</p></div></article>

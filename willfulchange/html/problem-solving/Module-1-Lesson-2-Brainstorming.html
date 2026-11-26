@@ -20,7 +20,6 @@
     .image-slot.brainstorm-image img { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; object-fit: cover; }
     .steps-carousel { --course-carousel-height: 270px; --course-carousel-mobile-height: 270px; --course-carousel-padding: 18px; margin-top: 18px; }
     .steps-carousel ul { margin: 10px 0 0; padding-left: 22px; font-size: 16px; line-height: 1.5; text-align: left; }
-    .steps-carousel .course-carousel__item p + p { margin-top: 10px; }
     .factor-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
     .factor-grid course-flip-card {
       --course-flip-card-height: 155px;
@@ -76,20 +75,24 @@
           <article data-carousel-item>
             <h3>Step 1</h3>
             <p>Clearly outline the problem or objective and define your desired goal.</p>
+            <div class="step-example"><h4>Example</h4><p>Some families miss pickups at a nonprofit food pantry when their work hours change. The team wants to brainstorm ways to make rescheduling easier so fewer families miss their pickups.</p></div>
           </article>
           <article data-carousel-item>
             <h3>Step 2</h3>
             <p>Create a diverse group.</p>
             <ul><li>Diverse representation</li><li>Inclusive environment</li><li>Equitable participation</li><li>Cultural sensitivity</li></ul>
+            <div class="step-example"><h4>Example</h4><p>Invite someone who uses the pantry, a pickup volunteer, the pantry coordinator, and the staff member who manages scheduling.</p></div>
           </article>
           <article data-carousel-item>
             <h3>Step 3</h3>
             <p>Set a time limit. Depending on the complexity of the problem, 15–60 minutes is a good place to start.</p>
+            <div class="step-example"><h4>Example</h4><p>The pantry team sets aside 30 minutes to generate ideas and reviews them at a separate meeting.</p></div>
           </article>
           <article data-carousel-item>
             <h3>Step 4</h3>
             <p>Begin the session with thought-provoking questions related to the problem you want to solve.</p>
             <ul><li>How might we…?</li><li>If we could solve…</li><li>If you could change…</li></ul>
+            <div class="step-example"><h4>Example</h4><p>How might we make it easier for families to reschedule a food pickup when their work hours change?</p></div>
           </article>
         </course-carousel>
       </section>
@@ -107,7 +110,7 @@
 
       <section class="panel" data-source-slides="9–10" aria-labelledby="title-3">
         <h2 class="panel-title" id="title-3">Learning check</h2>
-        <p class="panel-sub">Reorder the actions to match the brainstorming steps. Drag them, or use the Up and Down arrow keys.</p>
+        <p class="check-instructions">Reorder the actions to match the brainstorming steps. Drag them, or use the Up and Down arrow keys.</p>
         <course-matching-exercise class="brainstorm-match" left-label="Steps" right-label="Actions — reorder to match" item-label="action" aria-label="Match the four brainstorming steps with their actions">
           <script type="application/json">
 [

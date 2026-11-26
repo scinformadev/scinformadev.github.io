@@ -53,6 +53,8 @@ h1 { margin: 0; font-size: 22px; }
 .panel-title { margin: 0; color: var(--color-primary); font-family: var(--font-family); font-size: 24px; }
 .panel-sub { margin: 4px 0 14px; font-size: 17px; }
 
+.check-instructions { margin: 4px 0 8px; font-size: 16px; line-height: 1.35; }
+
 .definition-grid, .benefit-grid, .choice-grid { display: grid; gap: 12px; }
 .image-slot {
   display: flex;
@@ -84,6 +86,10 @@ h1 { margin: 0; font-size: 22px; }
 }
 .card h3 { margin: 0 0 5px; color: var(--color-primary); font-family: var(--font-family); font-size: 20px; }
 .card p { margin: 0; font-size: 16px; }
+.card-highlight {
+  border-left: 7px solid var(--color-accent);
+  background: var(--color-surface-muted);
+}
 .definition-card { border-left: 7px solid var(--color-accent); }
 .definition-card strong { color: var(--color-primary); }
 
@@ -97,6 +103,18 @@ h1 { margin: 0; font-size: 22px; }
 .benefit-card.team { border-left-color: var(--color-accent); }
 .benefit-card h3 { font-size: 18px; }
 .benefit-card p { font-size: 16px; }
+
+.step-example {
+  align-self: stretch;
+  margin-top: var(--step-example-margin, 20px);
+  padding: 14px 16px;
+  border-left: 5px solid var(--color-accent);
+  border-radius: 10px;
+  background: var(--color-surface-muted);
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.step-example h4 { margin: 0 0 6px; font-size: 18px; }
 
 .scenario {
   padding: 16px 18px;
